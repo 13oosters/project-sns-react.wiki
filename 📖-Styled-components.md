@@ -335,6 +335,6 @@ const styles = css`
 `
 
 ```
-🎨 Advanced Usage
+# 🎨 Advanced Usage
 
 ## 1️⃣**Theming**
